@@ -1,10 +1,11 @@
 
+
 # SkillRev Week 1 - Git Fundamentals
 
 ## Project Description
 This project is created as part of the SkillRev AI Native Internship Programme.
 
-The purpose of this project is to learn Git and GitHub fundamentals and understand version control.
+The purpose of this project is to understand Git and learn basic version control commands.
 
 ## Learning Objectives
 - Understand Git repositories.
@@ -26,7 +27,6 @@ Git is a distributed version control system used to track changes in files and m
 A Git repository is a location where project files and their version history are stored.
 
 ## Basic Git Workflow
-
 1. git init - Initialise a repository.
 2. git status - Check repository status.
 3. git add - Stage changes.
@@ -34,6 +34,5 @@ A Git repository is a location where project files and their version history are
 5. git log - View commit history.
 
 ## Conclusion
+I have practised basic Git commands and learned how to create a repository, track changes, and maintain commit history.
 
-I have practised basic Git commands and learned how to create a repository, 
-track changes, and maintain commit history.
