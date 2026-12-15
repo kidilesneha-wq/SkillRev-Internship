@@ -1,6 +1,6 @@
 
 
-# SkillRev Week 1 - Git Fundamentals
+# SkillRev day 2 - Git Fundamentals
 
 ## Project Description
 This project is created as part of the SkillRev AI Native Internship Programme.
