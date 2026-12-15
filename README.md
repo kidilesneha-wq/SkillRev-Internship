@@ -1,0 +1,20 @@
+
+# SkillRev Week 1 - Git Fundamentals
+
+## Project Description
+This project is created as part of the SkillRev AI Native Internship Programme.
+
+The purpose of this project is to learn Git and GitHub fundamentals and understand version control.
+
+## Learning Objectives
+- Understand Git repositories.
+- Learn basic Git commands.
+- Understand the staging area and commit process.
+- Learn how to manage project files using Git.
+
+## Commands Practised
+- git init
+- git status
+- git add
+- git commit
+- git log
