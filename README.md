@@ -18,3 +18,9 @@ The purpose of this project is to learn Git and GitHub fundamentals and understa
 - git add
 - git commit
 - git log
+
+## What is Git?
+Git is a distributed version control system used to track changes in files and manage source code.
+
+## What is a Git Repository?
+A Git repository is a location where project files and their version history are stored.
