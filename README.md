@@ -24,3 +24,16 @@ Git is a distributed version control system used to track changes in files and m
 
 ## What is a Git Repository?
 A Git repository is a location where project files and their version history are stored.
+
+## Basic Git Workflow
+
+1. git init - Initialise a repository.
+2. git status - Check repository status.
+3. git add - Stage changes.
+4. git commit - Save changes.
+5. git log - View commit history.
+
+## Conclusion
+
+I have practised basic Git commands and learned how to create a repository, 
+track changes, and maintain commit history.
