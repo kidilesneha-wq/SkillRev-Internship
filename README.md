@@ -115,6 +115,7 @@ git config --global user.email
 2. [Learn How to Use Git and GitHub – freeCodeCamp](https://www.freecodecamp.org/news/learn-how-to-use-git-and-github-a-beginner-friendly-handbook/)
 
 
+
 # Day 3 – 16 December 2026(Wednesday)
 
 ## Topic
@@ -170,7 +171,6 @@ https://github.com/kidilesneha-wq/SkillRev-Internship
 **Working Branch:** `day3-branch`
 
 **Date:** 16 December 2026
-3. [Git and GitHub for Beginners – Crash Course](https://www.youtube.com/watch?v=RGOj5yH7evk)
 
 ## Tools Used
 - Git
