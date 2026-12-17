@@ -1,0 +1,7 @@
+Day 4 Merge Conflict Practice
+
+Branch: feature-profile
+
+Project Status: Learning Git merge conflicts.
+
+Message: This is the feature branch version.
