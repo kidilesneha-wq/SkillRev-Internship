@@ -1,0 +1,7 @@
+Day 4 Merge Conflict Practice
+
+Branch: main
+
+Project Status: Practising Git branch merging.
+
+Message: This is the main branch version.
