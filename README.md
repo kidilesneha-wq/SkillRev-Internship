@@ -6,202 +6,51 @@
 **Phase:** Phase 1 – Core Foundations  
 **Week:** Week 1  
 **Repository:** SkillRev-Internship  
-**Status:** Day 1 & Day 2 Completed
+**Status:** Day 1 & Day 2 Day 3 and Day 4 Completed
 
 ---
+This repository documents my learning journey and practical work as part of the SkillRev Internship Program.
 
-# Day 1 – 14 December 2026 (Monday)
+The program focuses on developing technical knowledge, strengthening core development skills, and gaining practical experience through structured daily tasks, assignments, and hands-on exercises.
 
-## Topic: Introduction to Git & GitHub and Development Environment Setup
+Objectives
+Strengthen programming and technical fundamentals.
+Develop practical problem-solving skills.
+Understand industry-standard tools and development workflows.
+Gain hands-on experience through practical assignments.
+Maintain proper technical documentation and track learning progress.
+Build consistency through regular practice and implementation.
+Learning Approach
+The internship follows a structured learning approach involving:
 
-### Learning Objectives
-1. Understand the fundamentals of version control.
-2. Understand Git and GitHub and their differences.
-3. Understand the importance of source code management.
-4. Set up the development environment.
+Daily learning objectives and assigned tasks.
+Conceptual understanding of technical topics.
+Hands-on practical implementation.
+Documentation of commands, concepts, and learnings.
+Screenshots and other evidence of completed tasks.
 
-### Tasks Completed
-- Watched the assigned Git & GitHub learning materials.
-- Learned what Git is and why it is used.
-- Understood the difference between Git and GitHub.
-- Installed Git on my computer.
-- Installed Visual Studio Code.
-- Created and verified my GitHub account.
-- Configured Git username and email.
-- Practised checking Git version and configuration.
+Repository Structure
+Day-01, Day-02, etc.: Daily learning notes and practical documentation.
+Screenshots: Evidence of practical implementations and task completion.
+Project Folders: Practical exercises and implementations completed during the internship.
+Day-03 - Remote Repositories and Branching: Learning about Git remote repositories, cloning, pushing, pulling and branching.
+Current Progress
+Day-04 -Branch Merging, Merge Conflicts and Pull Request Workflow
 
-### Practical Exercises
-- Verified Git installation.
-- Configured Git locally.
-- Explored the GitHub dashboard.
-- Explored my GitHub profile and repository.
+Phase 1 – Core Foundations
 
-### Deliverables
-- Git installation verification.
-- GitHub profile and repository.
-- Git configuration.
-- Short notes explaining Git and GitHub.
+Currently working on Week 1, focusing on Git, GitHub, version control, and development fundamentals.
 
-### Status
-**Completed **
+Further phases, topics, and practical implementations will be documented as the internship progresses.
 
----
+Documentation & Updates
+This repository is a work in progress and will be updated weekly based on the internship schedule, learning flow, assigned tasks, and practical implementations.
 
-# Day 2 – 15 December 2026 (Tuesday)
+New topics, projects, screenshots, and learning outcomes will be added regularly to maintain a record of progress throughout the internship.
 
-## Topic: Git Fundamentals – Repository Creation and Basic Commands
+GitHub: https://github.com/kidilesneha-wq/SkillRev-Internship
 
-### Learning Objectives
-1. Understand Git repositories.
-2. Learn basic Git commands.
-3. Understand the working directory, staging area and commit process.
-4. Learn how to manage project files using Git.
-
-### Tasks Completed
-- Learned what a Git repository is.
-- Practised initialising a Git repository.
-- Understood the purpose of `git status`.
-- Learned how to add files to the staging area.
-- Understood how to commit changes.
-- Learned how to view commit history.
-- Understood the purpose of README.md.
-
-### Practical Exercise
-- Created a project folder named `skillrev-week1`.
-- Initialised a Git repository.
-- Created a README.md file.
-- Added a project description.
-- Practised staging and committing changes.
-- Organised daily work into separate folders.
-- Updated my GitHub repository.
-
-### Git Commands Practised
-
-bash
-git init
-git status
-git add .
-git commit -m "Initial commit"
-git log
-git --version
-git config --global user.name
-git config --global user.email
-
-
-### Key Concepts Learned
-- Repository
-- Working Directory
-- Staging Area
-- Commit
-- Commit History
-- README.md
-- Version Control
-
-### Deliverables
-- Local Git repository.
-- README.md file.
-- Minimum three meaningful commits.
-- Screenshots of Git commands and outputs.
-
-### Status
-**Completed**
-
----
-
-
-
-
-
-# Day 3 – 16 December 2026(Wednesday)
-
-## Topic
-GitHub Repository Management, Remote Repositories and Branching.
-
-## Learning Objectives
-- Understand remote repositories.
-- Learn how to connect local repositories with GitHub.
-- Understand cloning, pushing and pulling.
-- Understand branches and their importance.
-
-## Practical Tasks Completed
-
-### 1. Repository Cloning
-Cloned the existing SkillRev-Internship repository from GitHub to the local system using `git clone`.
-
-### 2. Repository Verification
-Used the `dir` and `git status` commands to verify the cloned repository and its current status.
-
-### 3. Branch Creation
-Created a new branch named `day3-branch` using `git checkout -b day3-branch`.
-
-### 4. Pushing Branch to GitHub
-Successfully pushed the newly created branch to the remote GitHub repository using `git push -u origin day3-branch`.
-
-## Screenshot Descriptions
-
-| Screenshot | Description |
-|---|---|
-| 01 – Repository Cloning | Successful cloning of the GitHub repository. |
-| 02 – Directory Structure | Verification of repository files and folders. |
-| 03 – Git Status | Checking the current branch and working tree status. |
-| 04 – Branch Creation | Creating and switching to `day3-branch`. |
-| 05 – Git Push | Successfully pushing the branch to GitHub. |
-
-## Git Commands Practised
-
-- `git clone`
-- `git status`
-- `git branch`
-- `git checkout -b`
-- `git push`
-- `git remote`
-
-## Learning Outcome
-
-Learned how to clone an existing GitHub repository, verify repository status, create a new branch, and push the branch to a remote GitHub repository.
-
-## GitHub Repository
-
-https://github.com/kidilesneha-wq/SkillRev-Internship
-
-**Working Branch:** `day3-branch`
-
-**Date:** 16 December 2026
-
-
-
-## Day 4 – 17 December 2026 (Thursday)
-
-Topic:Branch Merging, Merge Conflicts and Pull Request Workflow
-
-### Tasks Completed
-- Practised Git branch merging.
-- Merged the feature branch into the main branch.
-- Created and resolved a Git merge conflict.
-- Practised Git diff, log, switch, merge and push commands.
-- Created and reviewed a Pull Request.
-- Successfully merged Pull Request #4.
-
-### Merge Conflict Resolution
-Practised identifying merge conflicts between `main` and `feature-profile` and resolved the conflict by combining changes from both branches.
-
-### Deliverables
-- Branch merging evidence.
-- Merge conflict resolution screenshots.
-- Pull Request URL: [PR #4](https://github.com/kidilesneha-wq/SkillRev-Internship/pull/4)
-- Updated GitHub repository.
-
-### Screenshots
-All Day 4 screenshots are available in the `Day-4/Screenshots/` folder.
-
-### Learning Outcome
-Gained practical experience in Git branching, merging, conflict resolution, and the GitHub Pull Request workflow.
-
-## Tools Used
-- Git
-- GitHub
-- Visual Studio Code
-- Git Bash / Terminal
+Learning, Practising, Building and Improving.
 
 ## Learning Resources
 
