@@ -36,5 +36,30 @@
 - Pull Request URL.
 - Updated GitHub repository.
 
+
+
+## Deliverables
+
+### 1. Evidence of Branch Merging
+Successfully merged the `feature-profile` branch into the `main` branch through GitHub Pull Request #4.
+
+### 2. Screenshot of Merge Conflict Resolution
+Captured screenshots showing:
+- Identification of the merge conflict.
+- Conflict resolution by combining changes from both branches.
+- Successful completion of the merge.
+
+Screenshots are available in the `Day-4/Screenshots/` folder.
+
+### 3. Pull Request URL
+[Pull Request #4 – Feature profile](https://github.com/kidilesneha-wq/SkillRev-Internship/pull/4)
+
+**Status:** Merged
+
+### 4. Updated GitHub Repository
+[SkillRev-Internship Repository](https://github.com/kidilesneha-wq/SkillRev-Internship)
+
+**Status:** Updated successfully.
+
 ## Status
 In Progress
