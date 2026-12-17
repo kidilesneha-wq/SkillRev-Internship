@@ -1,0 +1,19 @@
+# Day 4 Merge Conflict Practice
+
+## Branch Versions
+
+**Feature Branch:** feature-profile
+
+Project Status: Learning Git merge conflicts.
+
+Message: This is the feature branch version.
+
+**Main Branch:** main
+
+Project Status: Practising Git branch merging.
+
+Message: This is the main branch version.
+
+## Conflict Resolution
+
+The merge conflict was resolved manually by combining the information from both branches.
