@@ -108,11 +108,7 @@ git config --global user.email
 
 ---
 
-## Learning Resources
 
-1. [Git & GitHub Crash Course for Beginners – 2026](https://www.youtube.com/watch?v=mAFoROnOfHs)
-
-2. [Learn How to Use Git and GitHub – freeCodeCamp](https://www.freecodecamp.org/news/learn-how-to-use-git-and-github-a-beginner-friendly-handbook/)
 
 
 
@@ -172,8 +168,43 @@ https://github.com/kidilesneha-wq/SkillRev-Internship
 
 **Date:** 16 December 2026
 
+
+
+## Day 4 – 17 December 2026 (Thursday)
+
+Topic:Branch Merging, Merge Conflicts and Pull Request Workflow
+
+### Tasks Completed
+- Practised Git branch merging.
+- Merged the feature branch into the main branch.
+- Created and resolved a Git merge conflict.
+- Practised Git diff, log, switch, merge and push commands.
+- Created and reviewed a Pull Request.
+- Successfully merged Pull Request #4.
+
+### Merge Conflict Resolution
+Practised identifying merge conflicts between `main` and `feature-profile` and resolved the conflict by combining changes from both branches.
+
+### Deliverables
+- Branch merging evidence.
+- Merge conflict resolution screenshots.
+- Pull Request URL: [PR #4](https://github.com/kidilesneha-wq/SkillRev-Internship/pull/4)
+- Updated GitHub repository.
+
+### Screenshots
+All Day 4 screenshots are available in the `Day-4/Screenshots/` folder.
+
+### Learning Outcome
+Gained practical experience in Git branching, merging, conflict resolution, and the GitHub Pull Request workflow.
+
 ## Tools Used
 - Git
 - GitHub
 - Visual Studio Code
 - Git Bash / Terminal
+
+## Learning Resources
+
+1. [Git & GitHub Crash Course for Beginners – 2026](https://www.youtube.com/watch?v=mAFoROnOfHs)
+
+2. [Learn How to Use Git and GitHub – freeCodeCamp](https://www.freecodecamp.org/news/learn-how-to-use-git-and-github-a-beginner-friendly-handbook/)
