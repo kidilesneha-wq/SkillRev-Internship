@@ -1,0 +1,5 @@
+@'
+Contact Sneha at sneha.kidile@example.com.
+For support, email support123@gmail.com.
+You can also reach admin@skillrev.org.
+'@ | Set-Content emails.txt
